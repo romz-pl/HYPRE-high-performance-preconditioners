@@ -1,6 +1,8 @@
 # HYPRE: A Library of High-Performance Preconditioners
 
-HYPRE (pronounced "hyper") is an open-source C library of scalable linear solvers and preconditioners for large sparse systems, developed at Lawrence Livermore National Laboratory's Center for Applied Scientific Computing (CASC). The name stands for High Performance Preconditioners. It is designed for distributed-memory parallel machines and has been ported to GPUs, so it runs on everything from a workstation to exascale-class systems. Its strength is in multigrid methods, especially algebraic multigrid (AMG), which is the best-known part of the library.
+[HYPRE](https://computing.llnl.gov/projects/hypre-scalable-linear-solvers-multigrid-methods) (pronounced "hyper") is an open-source C library of scalable linear solvers and preconditioners for large sparse systems, developed at Lawrence Livermore National Laboratory's Center for Applied Scientific Computing (CASC). The name stands for High Performance Preconditioners. It is designed for distributed-memory parallel machines and has been ported to GPUs, so it runs on everything from a workstation to exascale-class systems. Its strength is in multigrid methods, especially algebraic multigrid (AMG), which is the best-known part of the library.
+
+[HYPRE on GitHub](https://github.com/hypre-space/hypre)
 
 ## Purpose and Design Philosophy
 
